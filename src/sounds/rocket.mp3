@@ -1,0 +1,9 @@
+# Simulación de archivo de sonido - Cohete
+# En un juego real, este sería un archivo MP3
+# Para el juego de terminal, simulamos con texto
+
+FWOOSH! 🚀
+Sonido de cohete despegando
+Sonido: Silbido agudo seguido de explosión
+Duración: 2 segundos
+Volumen: Medio

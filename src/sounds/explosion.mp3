@@ -1,0 +1,9 @@
+# Simulación de archivo de sonido - Explosión
+# En un juego real, este sería un archivo MP3
+# Para el juego de terminal, simulamos con texto
+
+BOOM! 💥
+Sonido de explosión
+Sonido: Explosión fuerte con eco y fragmentos
+Duración: 2 segundos
+Volumen: Alto
